@@ -1,0 +1,71 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'"><meta name=viewport content="width=device-width, initial-scale=1"><title>مدى • رحلة المليون</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#100f20;color:#fff7eb;font:16px/1.65 Tahoma,Arial;max-width:960px;padding:0 16px 110px}header,section,.row,nav,article{display:flex;align-items:center;justify-content:space-between;gap:9px}header{height:74px}strong{font:bold 34px Georgia;color:#ffcc81}small{display:block;color:#bcb5d2;font-size:13px}button{cursor:pointer;border:none;border-radius:12px;font:bold 14px Tahoma,Arial;color:#fff;background:#393351;padding:13px;touch-action:manipulation}button:active{transform:scale(.96)}button:disabled{opacity:.45;cursor:default}.gold{background:#ffcb79;color:#271729}#scene{position:relative;overflow:hidden;border-radius:22px;background:#583479}canvas{width:100%;height:245px;display:block;image-rendering:pixelated}#over{position:absolute;inset:0;padding:22px;background:linear-gradient(270deg,#180f35ec,transparent 75%);text-shadow:0 2px 6px #301532}h1{font-size:36px;margin:6px 0;line-height:1.3}#over small{color:white}progress{width:175px;accent-color:#ffcc81;height:10px}section{background:#27223f;padding:15px;border-radius:16px;margin:12px 0;text-align:center}section div{flex:1}section div+div{border-right:1px solid #48415e}nav{position:fixed;bottom:0;right:0;left:0;background:#1c192ff7;max-width:928px;margin:auto;padding:8px 4px max(10px,env(safe-area-inset-bottom));z-index:5;border-radius:20px 20px 0 0;gap:0}nav button{flex:1;background:none;color:#aaa2c4;padding:6px 0;font-size:12px}svg{display:block;margin:0 auto 6px}.active{color:#ffcb79;background:#392c41}article{background:#211e36;border:1px solid #332e4a;padding:16px;border-radius:17px;margin:10px 0;flex-wrap:wrap}article div:first-child{flex:1;min-width:140px}h2{font-size:20px;margin:18px 0 8px}em{font-style:normal;color:#79ebc4}#note{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#fff0cd;color:#211731;padding:10px 18px;border-radius:14px;width:max-content;max-width:90%;z-index:9;pointer-events:none}#note:empty{display:none}.icon{font-size:28px;float:right;margin-left:12px}.news{color:#ffc786;font-size:14px}dialog{background:#25203b;color:white;border:none;border-radius:20px;text-align:center;width:min(90%,400px)}dialog::backdrop{background:#090719cc}#city{position:absolute;left:14px;bottom:14px;background:#171027cb}#main{animation:enter .28s}@keyframes enter{from{opacity:.35;transform:translateY(6px)}}@media(max-width:540px){canvas{height:211px}#over{padding:16px}h1{font-size:30px}body{padding-inline:11px}article{padding:12px}section{padding:11px 3px}header{height:64px}button{padding:12px 10px}}
+.tools select{color:white;background:#24262e;border:1px solid #383b43;border-radius:12px;width:32%;padding:10px 2px;font:13px Tahoma}.tools div{display:flex;justify-content:space-between}.tools small{margin:9px 0}.icon{font-style:normal}#items button{font-size:13px}#items small{line-height:1.8}#results{scroll-margin-top:74px}.products article{display:flex;flex-direction:column;align-items:stretch;gap:4px}.products article button{margin-top:2px}.products article b{line-height:1.4}.products article small{min-height:0}.products article button.gold{margin-top:auto} .appicon,header img{aspect-ratio:1;object-fit:cover}.card svg.lucide,article svg.lucide,button svg.lucide{max-width:32px;max-height:32px}img{max-width:100%}</style>
+<style>
+#intro{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;flex-direction:column;background:radial-gradient(ellipse at 50% 36%,#59217c,#160d2c 65%);text-align:center}
+#intro img{width:min(55vw,32vh);border-radius:24%;box-shadow:0 14px 55px #ff951c38;animation:lift 3s ease-in-out infinite alternate}
+@keyframes lift{to{transform:translateY(-8px)}}
+#intro h1{font-size:52px;color:#ffd186;margin:18px 0 0}
+#intro button{font-size:18px;width:240px;padding:16px;margin-top:14px}
+header img{width:38px;border-radius:10px;vertical-align:middle;margin-left:7px}
+.art{float:right;margin-left:9px;border-radius:10px;background:#332952}
+</style>
+<style>
+body{background:#0b0c10;max-width:650px;color:white;font-family:-apple-system,Tahoma,Arial;padding-bottom:105px}header{height:72px}strong{font: bold 21px Arial}#scene,section{display:none}article{background:#191a20;border-color:#2a2c32;border-radius:20px}button{background:#282b33;border-radius:18px}button.gold,.active{background:#ffcf70;color:#20180b}small{color:#a8abb6}nav{max-width:520px;background:#191b21f5;box-shadow:0 4px 24px #0009;border:1px solid #363941;bottom:8px;border-radius:30px;width:94%;padding:6px}nav button{padding:7px 0}nav svg{width:21px;height:21px}#wallet{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:#ddd;position:sticky;top:0;background:#0b0c10ed;padding:8px 4px;z-index:3}#hero,.photo{background-size:cover;background-position:center;border-radius:21px;display:flex;flex-direction:column;justify-content:end;align-items:start;padding:17px;min-height:170px;text-shadow:0 2px 7px black}#hero small,.photo small{color:white}.photo{min-height:135px;margin-top:14px}#hero b{font-size:33px;line-height:1.25}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 2px}.grid button,.rail button{background:none;padding:0;font-size:13px}.grid i,.rail i{width:min(16vw,74px);aspect-ratio:1;margin:auto auto 7px;display:grid;place-items:center;border-radius:27%;background:linear-gradient(145deg,var(--c),#090d21);box-shadow:inset 0 1px 2px #ffffff59}.grid svg,.rail svg{width:48%;height:auto;margin:0}.rail{display:flex;overflow:auto;gap:10px;padding:5px 0}.rail button{padding:10px 0;background:#1b2029;min-width:28%;border-radius:20px;color:#ffe5a9}.rail i{background:none;box-shadow:none}.rail svg{width:65%}input,textarea{width:100%;border:0;padding:13px;background:#22252c;color:white;border-radius:14px;font-size:16px;margin:8px 0}.products{display:grid;grid-template-columns:1fr 1fr;gap:9px}.products article{margin:0;display:block;padding:10px;min-width:0}.products button{width:100%;margin-top:6px}.products small{min-height:44px}.products img{width:100%;aspect-ratio:1.32;object-fit:cover;border-radius:13px}dialog{background:#191c23}h2{font-size:21px}.row img{width:46px;border-radius:15px}#note{font-size:14px}
+</style>
+<style>
+body{background:radial-gradient(ellipse at 85% 0,#102631 0,transparent 460px),#060e16;color:#f7f8f8;padding-bottom:115px;--edge:#243442;--amber:#f7ce82}
+header{height:72px}header img{border-radius:15px!important}#wallet{background:#081521f5;border:1px solid var(--edge);border-radius:20px;padding:8px 12px;margin:0 0 12px}button,textarea,input,.tools select{background:#1d3240}button.gold,nav .active,.tabs button.gold{color:#18222a;background:linear-gradient(135deg,#ffe5ac,#dbac57)}button:active{transform:scale(.95)}button{transition:transform .15s,background .25s}strong,h2{color:#f6d9a2}h2{font-size:19px;margin:15px 0}small{color:#a5b8c7}article,dialog{background:linear-gradient(120deg,#132432,#0e1b27);border:1px solid var(--edge)}nav{background:#0d1e2ef7;border-color:#344957;bottom:max(8px,env(safe-area-inset-bottom))}#main.enter{animation:roll .36s ease-out}@keyframes roll{from{opacity:.2;transform:translateY(14px)}to{opacity:1;transform:none}}dialog[open]{animation:roll .3s}dialog{max-height:83vh}
+.grid button{font-weight:500;font-size:13px;line-height:1.4}.grid .appicon{width:min(17vw,82px);margin:0 auto 6px;display:block;border-radius:26%;border:1px solid #91714278;box-shadow:0 6px 13px #0005}.grid{margin-bottom:19px;gap:15px 0}.appicon{width:46px;vertical-align:middle;border-radius:12px}article .appicon{float:right;margin-left:10px}.vista{min-height:175px;background-position:center 49%;box-shadow:inset 0 0 0 1px #f5ddae29}.vista b{font-size:24px}.vista:first-child b{font-size:28px}.dock{display:flex;margin:8px 0 15px;gap:6px}.dock button{flex:1;padding:12px 1px;background:#10212e;border:1px solid #243442;color:#9aedcd;border-radius:15px;line-height:1.6}.dock small{font-size:12px}
+.ticket{background:linear-gradient(140deg,#ffefc8,#f5dfb2);border-radius:19px;color:#0c2332;padding:18px;margin:16px 0;font-weight:bold}.ticket strong,.ticket small{color:#71542a}.barcode{height:32px;background:repeating-linear-gradient(90deg,#132839 0 2px,transparent 2px 6px,#132839 6px 10px,transparent 10px 13px,#132839 13px 14px,transparent 14px 16px);margin:14px 0}.ticket hr{border:0;border-bottom:2px dashed #97774166}.track{position:relative;height:42px;border-bottom:2px dashed #618b97;direction:ltr}.track span{position:absolute;font-size:32px;color:var(--amber);transition:left 1s linear}.tabs button{background:#18303f;border-radius:14px;min-width:32%;font-size:14px}.prices>div{padding:6px 0;border-bottom:1px solid #ffffff12}.bars{display:flex;gap:3px;align-items:end;height:45px;direction:ltr}.bars i{width:8%;background:linear-gradient(#69d9b1,#124247);border-radius:4px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<header><div><img alt="" src="mark.svg"><strong>مدى</strong>　رحلة المليون</div><button onclick="help()">؟</button><button class=gold onclick="endDay()" id=day></button></header>
+<div id=wallet></div><div id=scene><canvas id=sky></canvas><div id=over></div><button id=city onclick="go(3)"></button></div>
+<section id=stats></section><div id=main></div><nav id=nav></nav><div id=note role=status></div><dialog id=box></dialog>
+<script src="game.js"></script>
+<!--ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+—-
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+--></html>
